@@ -1,0 +1,5 @@
+0fe839c9-fa73-47ca-946d-656f6b55327d|Driver01|driver1|Kamal Perera|kamal@gmail.com|3.5|1
+da9cf24a-2d2c-4fe1-97f3-4085b4aa3103|Driver02|driver2|Deshan Kannangara|deshan@gmail.com|4.0|1
+8806cddc-0534-449b-b30d-4fbf7785781e|Driver03|driver3|Piyal Fernando|piyal@gmail.com|5.0|1
+c272b199-d212-4fa9-b7bc-5f37cabbae36|Driver04|driver4|Nimal Silva|nimal@gmail.com|4.0|1
+7e5169b7-c19a-4bb5-944d-40c9558fb93f|Driver05|driver5|Thisara Perera|thisara@gmail.com|5.0|1
